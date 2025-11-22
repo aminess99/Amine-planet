@@ -1,0 +1,7 @@
+{
+  "name": "طبيب النبات (Plant Doctor)",
+  "description": "تطبيق ذكي لتشخيص أمراض النباتات باستخدام الذكاء الاصطناعي",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
